@@ -1,6 +1,6 @@
 # mihretab-melak
 
-My personal website. Plain HTML, CSS and JavaScript with three.js for the 3D parts. There is no build step.
+My website moved to https://mire8.github.io/ and its code is in the Mire8.github.io repo. This repo only sends old links there.
 
 ## Run it
 
